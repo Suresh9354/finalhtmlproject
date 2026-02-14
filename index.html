@@ -1,0 +1,216 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Final Project</title>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+
+    <table border="1" width="100%">
+      <tr>
+        <td width="20%" align="center">
+          <img
+            height="100px"
+            width="150px"
+            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAA9lBMVEX///8Nh9T///0NPVT///wAhNMNh9UAgtL//v8AgNL7//8AgMyVw9oOPFSnzOJTotNZo9fs+PsAKkWBtti+2+lKmtUAeccAMEoAOFHBzNHS6fKizOgAOVEqTF3t8/Lp7e1ke4YAgcquuL0AfNIAIkAAL0vQ2d0ijcvN5e7x/fwTh8za7vSMwN4AJD0ANE+aq7I+XGtMZnYAHTxXoc1mqs+t1OUeistnqNgvkMi84u3b9vTR6e4AcL0AccWexdkAcr2MnabK0tIAEzQALkCVp68OP011i5VbdH8jSl1AX2k2Vmfa4uRHZnixwsduiJFRbXYAEThzutg9VGPqAAALdElEQVR4nO2djV/aSBPHl80bCQIFNIk2QhFQgghSwdrz6Z299rCVU5/n//9nnpndvCd69/Swos987z4KmyXZX2Z2ZnaJd4wRBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEE8C/whch3VXFPmDE891CeGq9ZLl/BX+O3nHsGPwFmj/hBnSZtZKqvNi87g198kPtJ6O/Q5U3/W8P8GnB/3NF0rwugmFXJuXVSOC87QsI3oIyXNNO3z1jHbIHfm7NjUBTDAzItRQiGEkYVptArO0Kjoic+V4B+jMrZ+noK/AhTaJYFeyjKyErZQ2YWmd/18vGxUsp/XdbO+SUEpr1DXCxTybbOkGeP859MKg5/m2cZIhHn4yRQYpiaHasBLQTfha5ztgP/po8ZDNtQr4iQaStTAU2s/U8WjcH87ZEdI1OZRQ6QQUv3HHo69wIiBQq2Gn3h7VhFW1LVzf5PCTcAbodDYyh0oc4vVDaFw5GcPBgpFnAVNl0fCjKXKNtuwGgeGEynMjcxSh4acYWZOf6hwj8ny7dKUHVubppA9opCr7MyQQUQ7sjIDlwp1oRA+ybEr9DXqm1anPmbDOKWAbWo8HSaTNhR9x4Y4zcUG5UTBo17KP2ihQu3IT9dkGYWM1Uxhw6ONyRcBjygEE3Y1ESCxZDEXRV6asaFe0i6y7vzcPKiQly02N+CQfvQB/U/LuF9WIZdJx6hvWqR5xIaqFGGMP4owaW6njma9dCEzYlH587w8bEPOWzI6HvvnorTeYckeYSyV6w7/bVdUNboxfEE2bIzEoOuMjWF9BOb6mFwAhnXp2Ryol4wg5G5cKH3EhmwsgqO5jUlDeOAOVDnR8bBqk2vKoGrX7e3cFZ6bBxTCS1/6HUR/FWo3kDLqDQtsCJFWphRYKmLps1kuyh5SiK+2zDhybIvX2hnL2TBEFxYc841z0gcUli3uj7BZk+sm60K8sYfxB7MKdd24GIrlyIbxoJfWpNnmopXLd0ZiTypUqBmCyuhs24f4+1IUcuYfycXQR7+B/IJxVYPMEaWCMNK0toDa9mVuebUpPKCQ14LwP+qOBPKdMWcZhUE+3OCt7wcUWkdB9MBNNFFvyteVaMcwqmnkxr71whSyhVzPRkuLMFwarbRCPV5bbCqFCst8JzBgsIUqQcndRtaGzzXyv0uRwjLbFmW0rnW7lYButyslh7vDL1khNO0YpRFU0fNGAlkB6GBEMeNetsKhLeKLfZz8WtGXhbgxljnvJStU2RsRPM16crmkBov40qjBXpRC1BMqDOpqPqzg0r5k49ZnOYSzRld8AWNu8TJ7SQqFDfVUpDkzcVFUSi/1oCBrGWBaTR/52NGvyPSx8QohVddt5NM4TNl7/5IN6a0nOHr8SR74Fd83fpNvNl4hSAzg4fI2bMluvXEWdhXvinsVUF7/oP938sMMI+iPDK9cfMIfONOaKBwQsq7VLI9+FB2IBvGETNMPWwi7HV5d39zczJa3Potqavh1uJtaYw1rebatMm+kG9CAndsCM64+M7Z7AMSn7eDbgzUKLsOE6k/TbZzd7p84rud63qTpLONNbM6uTxP9VNbqmTnsFhQHyYZeC+9R+/dblr3M6ssuY59/HziD5ipsve87g/d3D7nVj/G1qaQb2vd9r1pVBFXPS1h4ddI8TCk0Sjn0cxZ80xYivspoe820RIut/uij7ZaOUp1cB627zSpcc51P8ECA/MNNX7v9bYLavInjTDzXVdqxdy0n0VBihZppxGhab879rqlpUVNvjv7Zdr3+bWQa/LWCC6PCtgO3s38oD+27itKcri0ECKZNxbuxYke0TsGAVW9wupx+Xc6UphLf0A6MBYcSlXctE7dyxq0kNcggx8mGX338erENQ+9HdxKu1/FcBRSKEVQV97tYQ8NgFO90vRt21jdPUZq78c29GoBvDr4H3ti+/d6J+i4n4E/vMgrN3PNE2d0o0R8VBooYhs4OeEpVvrdu3Gq1iZHIR+fpf17jJIQzHTTBR7ybqKkDs0IZLKOMmEga7ROYI4oTBQXppeZlfL4yxGGuppIfFgqBDdEZd4ODHQXeh4oP4cSuC9e5chRlcrdOgXCqfQ+vHN1cvEjVm1n5qwTWVSbLeBEiFO7F60omZ5gseKJ1F74UNqwKK2JN1MH5FtgUPvEO7Dn4yjpfMMx01mvCWzAh3E3vz7ANPaa/YvlqTG3DCD2Yo/3QbXMKrY/jIZPWz1wnUiisiC5aTSpsf4GjbhuFQphZY6KQYWWyhGufBPPO74Pi/YJ0xNlXB4x771bdZbFCxrds08ZHhnhjka4CFr5UiEnI2QWB8MaL5iUX4U5x70EgXHu95d0unLnfeOcqk3vZsDpRYgkphRaM0DnAfOUGfhQqjMZ0rpW0CzCYf24kU75hmHXeBkXutYdh7RZctDq4BrnR5IBgA4cVJW5ZF6eeAsERdFabMiF9BsnOVVHX6UCpfmkInVfSxhmFnI3EkwqMXdrpGgC36NCGg+nKgZnmoKtPV804tnJxq6siUq/Xhod9GWTAYTALYEtTKsgBWaUKYU6EO8dXCxV2dXzaBLd0kkUAJn2woVAoaxYw3pW4UmQxqAcxtlabnXXqg3Bw7yoeTDq0j3IiskC7D156n7uRHLIK3PIV1JKOMLLF8vOwYeNXxhzicKP2NgXOw36z+R4K4NsT9MUlyyrsYEx3MhXyPxRowUUg9R2gLswCd9hqKeBCJ1bm8SAuyik5V+Fme4rIkdlYil9QGS1msUws5bhead+uVmIJMT1RBugvKYVQArxzRaZYq0R2PUGXnAKneAOFEe8m0kYZI95isHuHXe8gnQymBQp9fHgPn9xj8muMJCpvvG21FuILqum/RW2bVshQobJeheBwTUxKUGA7jitTOZPRFSN6UNNANxV/YaxT3LArGhGGLRTal2AhrFzmRkkrHfnx/kBSYK3bM+3eaMFUlR1YhQq96toV3okU5cH6AVaCYMR+GwXNRKKKa+SDDhgLoy12FcBx9G0e1aV4C47PTK2k9xbi1EkvFa9rn0Zbe3vjSu8j+j8PY9rTKmQYrhVlX4L19+RKWBYXM8rgdHrY6Rwe3CnvV9D4fQICg677Hr62eKhwcbk3rM27+OSGGXxlbB3vpbj8z3xxvNdg2zY+42j9HIWw8pwk6lELxu3CyhMLuT4GdHfQPDlpwkofpydkyeokqgOwdEUjB+tDw4b8Lp7SNM/EROPWWc9OYVa6FduGOTrvDcON56dWyEWZ68ZLsQMnSoS3X1wlQgSgmQvLgmhN0YFYg6uR1Bpf1wxzrMoYfGnn/wIAn656w2q9RejBT6/wynHd5kH4lls4HZtogzJbnfYnntDnuQPw0sP3ruvcR13ZneO5sJpFL038IcqHPQw5eMuOba3oz1VgsT+GiRoq7LtuP6kQd4bWqdD6PpvNvidW09M/Z7PTAyaT/eHdfhP5do0bcUvoehqtS2Gqns5mf76DjLK1E/ChtWjItaC4B4udDPX6m52ds4Z1YURfk+NJThO7Pldw/dlaFYpf2b9UihVb7dXhqtOOO+VXGyq2hXvgiVUv5hgrAZx1frQFvax570PcLbNXYRVe5Icpy4BeToR1LDXD/Ye4uRw9IZO9OEw5VYV/Acx4qT+0US01AZztl5F91Gqd9478ePeVp9OKmt4b+OcSCx4QyX4TIzN5Yj8j0VMcTn4yV6ilerPGh0rPrsz9xF3MbXSL+uLFAhqHw8bGPpKyBkQBiHs2zz2QJyOcFa/XhgRBEARBEARBEARBEARBEARBEARBEARBEARBEARBEARBEK+fcln82Ij/CtPTILW9boVl1n7lNiyjwNetsPya5yEIa8tQ89wjeSrQRfHHi/y/vhEEQRAEQRAEQRAEQfz/8F89ygST7n49nwAAAABJRU5ErkJggg=="
+            alt="Tap Academy"
+          />
+          <br />
+
+          <b>Website built by Suresh S</b>
+        </td>
+
+        <td align="right">
+          <a href="#about">About</a> | <a href="#projects">Projects</a> |
+          <a href="#contact">Contact</a>
+        </td>
+      </tr>
+    </table>
+
+    <br /><br />
+
+    <!-- HERO -->
+
+    <center>
+      <h3>🚀 EDTECH EXCELLENCE</h3>
+      <h1>Master HTML with TAP Academy</h1>
+
+      <p>
+        Begin your web development journey with HTML and build real-world
+        projects.
+      </p>
+
+      <p>
+        <a href="#projects">👉 View My Projects</a> |
+        <a href="#about">Why Learn HTML?</a>
+      </p>
+
+      <br />
+
+      <table border="1" width="60%">
+        <tr align="center">
+          <td>
+            <h2>6+</h2>
+            Projects Built
+          </td>
+
+          <td>
+            <h2>100%</h2>
+            Pure HTML
+          </td>
+
+          <td>
+            <h2>∞</h2>
+            Possibilities
+          </td>
+        </tr>
+      </table>
+    </center>
+
+    <hr />
+
+    <!-- ABOUT -->
+
+    <center>
+      <h2 id="about">About The Course</h2>
+    </center>
+
+    <table border="1" width="80%" align="center">
+      <tr>
+        <td width="30%" align="center">
+          <h1>🌐</h1>
+          <h1>&lt;/&gt;</h1>
+        </td>
+
+        <td>
+          <h3>HyperText Markup Language</h3>
+          <p>
+            HTML is the backbone of every website on the internet. It defines
+            structure and content. Under Trainer Harshit Sir you will learn HTML
+            through hands-on projects.
+          </p>
+
+          <table border="1" width="100%">
+            <tr align="center">
+              <td>✓ Semantic Elements</td>
+              <td>✓ Forms & Inputs</td>
+              <td>✓ Tables & Lists</td>
+              <td>✓ Multimedia</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+    <hr />
+
+    <!-- PROJECTS -->
+
+    <center>
+      <h2 id="projects">My HTML Projects</h2>
+      <p>Explore 6 amazing projects built during my HTML learning journey.</p>
+    </center>
+
+    <table border="1" width="100%" cellpadding="10">
+      <tr align="center">
+        <td width="33%">
+          <h1>🎥</h1>
+          <h3>Project 01</h3>
+          <b>Multimedia Blog</b>
+          <p>Audio, video, img, poster, mark, strong</p>
+          <a href="./Multimedia.html">View Project</a>
+        </td>
+
+        <td width="33%">
+          <h1>👤</h1>
+          <h3>Project 02</h3>
+          <b>Developer Portfolio</b>
+          <p>Nav, section, footer</p>
+          <a href="./protfolio.html">View Project</a>
+        </td>
+
+        <td width="33%">
+          <h1>📅</h1>
+          <h3>Project 03</h3>
+          <b>Course Time Table</b>
+          <p>Table, rowspan, colspan</p>
+          <a href="./table.html">View Project</a>
+        </td>
+      </tr>
+
+      <tr align="center">
+        <td>
+          <h1>😊</h1>
+          <h3>Project 04</h3>
+          <b>Blog Page</b>
+          <p>Audio, video, img, poster, mark, strong</p>
+          <a href="./blog.html">View Project</a>
+        </td>
+
+        <td>
+          <h1>📝</h1>
+          <h3>Project 05</h3>
+          <b>Registration Form</b>
+          <p>Form, fieldset, input</p>
+          <a href="./Register.html">View Project</a>
+        </td>
+
+        <td>
+          <h1>🗞</h1>
+          <h3>Project 06</h3>
+          <b>Iframe</b>
+          <p>Header, iframe, maps</p>
+          <a href="./iframe.html">View Project</a>
+        </td>
+      </tr>
+    </table>
+
+    <hr />
+
+    <!-- TRAINER -->
+
+    <center>
+      <h2 id="contact">Contact</h2>
+      <p>Full Stack Web Development at TAP Academy</p>
+      <p>Email : <a href="mailto:suresh@gmail.com">suresh@gmail.com</a></p>
+      <p>Phone : <a href="tel:+919876543210">+91 9876543210</a></p>
+
+      <p>
+        The TAP Academy is Intership based training program in which you will
+        get 100% practical training and work on real world projects. You will be
+        trained by industry experts and get placement assistance.
+      </p>
+
+      <table border="1" width="60%">
+        <tr align="center">
+          <td>
+            <h2>6+</h2>
+            Projects
+          </td>
+
+          <td>
+            <h2>6+</h2>
+            Months of Training
+          </td>
+
+          <td>
+            <h2>4.9★</h2>
+            Rating
+          </td>
+        </tr>
+      </table>
+    </center>
+
+    <hr />
+
+    <!-- FOOTER -->
+
+    <center>
+      <p>© 2026 HTML Mastery | Built with Pure HTML</p>
+    </center>
+  </body>
+</html>
